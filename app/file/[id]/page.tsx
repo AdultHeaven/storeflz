@@ -10,7 +10,6 @@ import TrafficStarsPush from '../../comp/TrafficStarsPush';
 import AffiliatePop from '../../comp/AffiliatePop';
 import CandyVideoOverlay from '../../comp/CandyVideoOverlay';
 import StripchatOverlay from '../../comp/stripchatOverlay';
-import CreateAiGirlfriendPanel from '../../comp/CreateAiGirlfriendPanel';
 import CandyAdBanner from '../../comp/CandyAdBanner';
 import NativeAdBanner from '../../comp/NativeAdBanner';
 import { notFound } from "next/navigation";
@@ -203,9 +202,6 @@ export default async function FileViewPage({ params }: { params: { id: string } 
           </div>
 
           <MirrorList mirrors={mirrors} pageUrl={pageUrl} />
-
-          {/* Create AI Girlfriend Panel */}
-          <CreateAiGirlfriendPanel />
 
           {/* Contextual Download Tips (moved below links) */}
           {(hasGofile || hasPixeldrain || hasMega || hasWalkfiles) && (
