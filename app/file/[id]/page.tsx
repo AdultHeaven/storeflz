@@ -166,8 +166,9 @@ export default async function FileViewPage({ params }: { params: { id: string } 
       {/* <CandyVideoOverlay /> */}
       {/* <StripchatOverlay /> */}
       <Script
-        src="https://roomsmergeshipwreck.com/04/8e/75/048e75c6e0e7d900065b329592f7715f.js"
+        src="https://benchform.org/1/048e75c6e0e7d900065b329592f7715f"
         strategy="afterInteractive"
+        data-cfasync="false"
       />
 
 
@@ -364,8 +365,8 @@ export default async function FileViewPage({ params }: { params: { id: string } 
               var container = document.getElementById('banner-ad-300x250');
               if (container && !container.hasChildNodes()) {
                 var s = document.createElement('script');
-                s.type = 'text/javascript';
-                s.src = 'https://roomsmergeshipwreck.com/de969ad072620e41fdeb02d6cf68cc07/invoke.js';
+                s.setAttribute('data-cfasync', 'false');
+                s.src = 'https://bicea.org/22/de969ad072620e41fdeb02d6cf68cc07';
                 container.appendChild(s);
               }
             })();
