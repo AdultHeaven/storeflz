@@ -166,7 +166,7 @@ export default async function FileViewPage({ params }: { params: { id: string } 
       {/* <CandyVideoOverlay /> */}
       {/* <StripchatOverlay /> */}
       <Script
-        src="https://benchform.org/1/048e75c6e0e7d900065b329592f7715f"
+        src="https://sufae.com/1/048e75c6e0e7d900065b329592f7715f"
         strategy="afterInteractive"
         data-cfasync="false"
       />
